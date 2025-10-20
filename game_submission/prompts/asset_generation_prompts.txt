@@ -1,0 +1,5 @@
+Prompt: "Create CSS styling for a wildfire simulation game with a modern interface, including a canvas grid, legend panel, and control panel."
+Result: Provide styles for a gradient canvas background, a color legend (unburned, burning, burned, forecast), and a responsive control panel with sliders and buttons.
+
+Prompt: "Suggest a color palette for a wildfire simulation game, representing the states of unburned, burning, and burned."
+Result: Unburned: green (#7fc97f), Burning: orange (#ff6f3c), Burned: dark gray (#4b4b4b), Forecast: translucent blue (rgba(60,140,255,0.5)).

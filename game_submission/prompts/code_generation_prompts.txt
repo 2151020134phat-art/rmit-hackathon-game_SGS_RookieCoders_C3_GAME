@@ -1,0 +1,5 @@
+Prompt: "Create JavaScript code for a 2D wildfire simulation using HTML5 Canvas, featuring a cellular automaton model, user-drawn polygons for forecasting, and scoring based on accuracy."
+Result: Provide a complete implementation including fire-spreading grid, wind and humidity effects, polygon drawing, and intersection-over-union (IoU) based scoring.
+
+Prompt: "Create an HTML structure for a wildfire simulation game with a canvas, control panel, and legend panel."
+Result: Build an index.html file containing a canvas for the game grid, a legend for cell states, and a control panel with sliders for wind, humidity, and simulation steps.

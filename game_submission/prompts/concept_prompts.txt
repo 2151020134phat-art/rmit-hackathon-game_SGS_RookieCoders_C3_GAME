@@ -1,0 +1,5 @@
+Prompt: "Propose ideas for a 2D web game about climate change in Vietnam or Australia, designed as a simulation or board-style game that is educational and engaging, emphasizing environmental factors."
+Result: A wildfire forecasting game where players predict burn areas by drawing polygons, adjust wind and humidity, and are scored based on accuracy. Uses a cellular automaton model for realistic simulation.
+
+Prompt: "Suggest a simple game mechanic for a wildfire simulation that teaches players about environmental factors."
+Result: Players set wind direction and humidity, draw their forecast area, and run the simulation. Fire spreads based on a probabilistic model influenced by environmental conditions, and scoring is based on intersection-over-union (IoU).
